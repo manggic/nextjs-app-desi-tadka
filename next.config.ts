@@ -1,43 +1,18 @@
+
 import type { NextConfig } from "next";
 
-// next.config.js
-/** @type {import('next').NextConfig} */
-const nextConfig = {
+const nextConfig: NextConfig = {
   images: {
     remotePatterns: [
-      // Simply Recipes (image CDN path)
-      {
-        protocol: 'https',
-        hostname: 'www.simplyrecipes.com',
-        pathname: '/thmb/**',
-      },
-      // Google image CDN (thumbnail)
-      {
-        protocol: 'https',
-        hostname: 'encrypted-tbn0.gstatic.com',
-      },
-      // Untold Recipes
-      {
-        protocol: 'https',
-        hostname: 'untoldrecipesbynosheen.com',
-        pathname: '/wp-content/uploads/**',
-      },
-      // Alamy
-      {
-        protocol: 'https',
-        hostname: 'c8.alamy.com',
-        pathname: '/comp/**',
-      },
-      // Indian Healthy Recipes
-      {
-        protocol: 'https',
-        hostname: 'www.indianhealthyrecipes.com',
-        pathname: '/wp-content/uploads/**',
-      },
+      { protocol: "https", hostname: "upload.wikimedia.org" },
+      { protocol: "https", hostname: "pbs.twimg.com" },
+      { protocol: "https", hostname: "cdn.prod.website-files.com" },
+      { protocol: "https", hostname: "static.vecteezy.com" },
+      { protocol: "https", hostname: "logowik.com" },
+      { protocol: "https", hostname: "registry.npmmirror.com" },
+      { protocol: "https", hostname: "encrypted-tbn0.gstatic.com" },
     ],
-    formats: ['image/avif', 'image/webp'],
   },
 };
 
-module.exports = nextConfig;
-
+export default nextConfig;
